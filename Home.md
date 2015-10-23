@@ -1,4 +1,4 @@
-Welcome to the Roma wiki!
+Welcome to the ROMA wiki!
 
 ROMA is a software package written in Java for the quantification and representation of biological module activity using expression data.
 
